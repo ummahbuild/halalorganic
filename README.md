@@ -107,3 +107,7 @@ Web: http://localhost:3000 · API: http://localhost:4000/v1/countries
 ## Help wanted
 
 See [contributor tracks](docs/contributor-tracks.md), [field protocols](docs/field-research-protocol.md) and [open issues](https://github.com/ummahbuild/halalorganic/issues).
+
+## Public research directories and fieldwork
+
+[Certification authorities](research/directories/certification-authorities.md) · [Meat and feed companies](research/directories/meat-feed-companies.md) · [Laboratory discovery](research/directories/laboratories.md) · [Organic assurance](research/directories/organic-assurance.md) · [Fieldwork instruments](research/fieldwork/README.md).
