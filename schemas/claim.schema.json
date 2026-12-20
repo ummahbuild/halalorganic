@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Research claim and evidence",
+  "type": "object",
+  "required": [
+    "id",
+    "statement",
+    "country",
+    "source_url",
+    "event_year",
+    "status",
+    "denominator",
+    "limitations"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "statement": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "published_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrieved_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "event_year": {
+      "type": "integer",
+      "minimum": 1900
+    },
+    "status": {
+      "enum": [
+        "verified-primary",
+        "verified-secondary",
+        "reported",
+        "hypothesis",
+        "unverified",
+        "disputed"
+      ]
+    },
+    "denominator": {
+      "type": "string"
+    },
+    "quantity": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reviewer": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

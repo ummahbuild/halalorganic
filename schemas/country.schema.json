@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ummahbuild/halalorganic/schemas/country.schema.json",
+  "title": "Halal Organic country research profile",
+  "type": "object",
+  "required": [
+    "iso",
+    "name",
+    "research_status",
+    "updated_at",
+    "sources"
+  ],
+  "properties": {
+    "iso": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "research_status": {
+      "enum": [
+        "scoping",
+        "under_review",
+        "source_verified",
+        "field_audited"
+      ]
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

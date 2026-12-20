@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Provenance lot event prototype",
+  "type": "object",
+  "required": [
+    "event_id",
+    "event_type",
+    "occurred_at",
+    "actor_id",
+    "lot_id",
+    "evidence_urls"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string"
+    },
+    "event_type": {
+      "enum": [
+        "feed_received",
+        "animal_cohort_registered",
+        "slaughter_recorded",
+        "processed",
+        "packaged",
+        "shipped",
+        "received",
+        "temperature_observed",
+        "quality_hold",
+        "quality_released",
+        "recalled"
+      ]
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "actor_id": {
+      "type": "string"
+    },
+    "lot_id": {
+      "type": "string"
+    },
+    "input_lots": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "output_lots": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_urls": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "format": "uri"
+      }
+    },
+    "review_status": {
+      "enum": [
+        "unknown",
+        "declared",
+        "verified",
+        "disputed"
+      ]
+    }
+  }
+}
