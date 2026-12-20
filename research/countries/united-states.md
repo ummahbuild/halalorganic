@@ -1,18 +1,18 @@
 # United States — halal, GMO, feed and food supply-chain research
 
-**ISO:** High GE acreage, large meat and feed industries, minority halal market. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** USA · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-National meat/dairy animal feed is broadly GE-derived, but certified halal subgroup needs separate farm evidence.
+High GE acreage, large meat and feed industries, minority halal market.
 
 ## Farm → feed → slaughter → processing
 
-Soy, maize, canola and cottonseed oils are major potential GM-derived food ingredients.
+National meat/dairy animal feed is broadly GE-derived, but certified halal subgroup needs separate farm evidence.
 
 ### Evidence currently available
 
-Audit halal retail brands, slaughter facilities, feed origin, USDA organic dual certification, cold chains and ingredient scanner accuracy.
+FDA: **>95%** US meat/dairy animals consume GM crops, **not specifically halal animals**; USDA: **>90%** US maize/soy/cotton acreage GE.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-[USDA ERS](https://www.ers.usda.gov/data-products/adoption-of-genetically-engineered-crops-in-the-united-states/recent-trends-in-ge-adoption) and [FDA animal food](https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-and-food-animals). Halal certifiers are private and multiple.
+Soy, maize, canola and cottonseed oils are major potential GM-derived food ingredients.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-FDA: **>95%** US meat/dairy animals consume GM crops, **not specifically halal animals**; USDA: **>90%** US maize/soy/cotton acreage GE.
+[USDA ERS](https://www.ers.usda.gov/data-products/adoption-of-genetically-engineered-crops-in-the-united-states/recent-trends-in-ge-adoption) and [FDA animal food](https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-and-food-animals). Halal certifiers are private and multiple.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[FDA](https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-and-food-animals); [USDA](https://www.ers.usda.gov/data-products/adoption-of-genetically-engineered-crops-in-the-united-states/recent-trends-in-ge-adoption)
+Audit halal retail brands, slaughter facilities, feed origin, USDA organic dual certification, cold chains and ingredient scanner accuracy.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[FDA](https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-and-food-animals); [USDA](https://www.ers.usda.gov/data-products/adoption-of-genetically-engineered-crops-in-the-united-states/recent-trends-in-ge-adoption)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 

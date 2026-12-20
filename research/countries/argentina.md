@@ -1,18 +1,18 @@
 # Argentina — halal, GMO, feed and food supply-chain research
 
-**ISO:** Major soymeal and commodity export origin supplying halal-market poultry-feed factories. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** ARG · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Investigate crushed soybean meal exports, actual crop adoption and identity-preserved non-GM shipments.
+Major soymeal and commodity export origin supplying halal-market poultry-feed factories.
 
 ## Farm → feed → slaughter → processing
 
-Soybean/sunflower and oil refinery pathways; do not infer all shipments are GM.
+Investigate crushed soybean meal exports, actual crop adoption and identity-preserved non-GM shipments.
 
 ### Evidence currently available
 
-Build port, crushing and exporter registry; request certified non-GM identity-preservation, supplier mass balance and price premium.
+Argentina is a leading *supplier origin* in confirmed 2024 Saudi, Malaysia and Türkiye soymeal import records; source origin alone is not product GM assay.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-[USDA FAS biotech annual Argentina](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology+and+Other+New+Production+Technologies+Annual_Buenos+Aires_Argentina_AR2025-0022.pdf) documents regulated biotech events.
+Soybean/sunflower and oil refinery pathways; do not infer all shipments are GM.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-Argentina is a leading *supplier origin* in confirmed 2024 Saudi, Malaysia and Türkiye soymeal import records; source origin alone is not product GM assay.
+[USDA FAS biotech annual Argentina](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Biotechnology+and+Other+New+Production+Technologies+Annual_Buenos+Aires_Argentina_AR2025-0022.pdf) documents regulated biotech events.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[Saudi WITS](https://wits.worldbank.org/trade/comtrade/en/country/SAU/year/2024/tradeflow/Imports/partner/ALL/product/230400); [Malaysia WITS](https://wits.worldbank.org/trade/comtrade/en/country/MYS/year/2024/tradeflow/Imports/partner/ALL/product/230400)
+Build port, crushing and exporter registry; request certified non-GM identity-preservation, supplier mass balance and price premium.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[Saudi WITS](https://wits.worldbank.org/trade/comtrade/en/country/SAU/year/2024/tradeflow/Imports/partner/ALL/product/230400); [Malaysia WITS](https://wits.worldbank.org/trade/comtrade/en/country/MYS/year/2024/tradeflow/Imports/partner/ALL/product/230400)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 

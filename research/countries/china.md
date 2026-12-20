@@ -1,18 +1,18 @@
 # China — halal, GMO, feed and food supply-chain research
 
-**ISO:** Major soy crushing and processing economy with region-specific halal (qingzhen) supply systems. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** CHN · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Imported soybeans may be crushed into feed and oils; distinguish approved imported biotech products from cultivation permissions.
+Major soy crushing and processing economy with region-specific halal (qingzhen) supply systems.
 
 ## Farm → feed → slaughter → processing
 
-Soybean and rapeseed cooking oils, peanut and palm blends; regional differences require sampling.
+Imported soybeans may be crushed into feed and oils; distinguish approved imported biotech products from cultivation permissions.
 
 ### Evidence currently available
 
-Compare Ningxia/Xinjiang and major cities, qingzhen restaurant license evidence, Mandarin-language scanner apps and ingredient origin.
+No halal-specific GM-feed share identified; importing soy does not identify a restaurant's oil or meat.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-Local market licensing and qingzhen certification vary by province; do not claim one uniform nation-wide scheme.
+Soybean and rapeseed cooking oils, peanut and palm blends; regional differences require sampling.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-No halal-specific GM-feed share identified; importing soy does not identify a restaurant's oil or meat.
+Local market licensing and qingzhen certification vary by province; do not claim one uniform nation-wide scheme.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[FAOSTAT](https://www.fao.org/faostat/); [Comtrade](https://comtradeplus.un.org/)
+Compare Ningxia/Xinjiang and major cities, qingzhen restaurant license evidence, Mandarin-language scanner apps and ingredient origin.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[FAOSTAT](https://www.fao.org/faostat/); [Comtrade](https://comtradeplus.un.org/)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 

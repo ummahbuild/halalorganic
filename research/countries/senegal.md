@@ -1,18 +1,18 @@
 # Senegal — halal, GMO, feed and food supply-chain research
 
-**ISO:** Millet/groundnut and livestock production with imported commodity feeds. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** SEN · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Compare smallholder grazing, poultry feed mills and oilcake imports.
+Millet/groundnut and livestock production with imported commodity feeds.
 
 ## Farm → feed → slaughter → processing
 
-Groundnut oil, palm and imported vegetable oils are audit hypotheses.
+Compare smallholder grazing, poultry feed mills and oilcake imports.
 
 ### Evidence currently available
 
-Audit Dakar processors, groundnut meal contamination/aflatoxins, imports and cold-chain capacity.
+No representative halal meat feed provenance estimate.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-National food and halal regulation documentation needs local-language verification.
+Groundnut oil, palm and imported vegetable oils are audit hypotheses.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-No representative halal meat feed provenance estimate.
+National food and halal regulation documentation needs local-language verification.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[FAOSTAT](https://www.fao.org/faostat/); [UN Comtrade](https://comtradeplus.un.org/)
+Audit Dakar processors, groundnut meal contamination/aflatoxins, imports and cold-chain capacity.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[FAOSTAT](https://www.fao.org/faostat/); [UN Comtrade](https://comtradeplus.un.org/)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 

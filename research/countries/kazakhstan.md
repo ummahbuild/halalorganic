@@ -1,18 +1,18 @@
 # Kazakhstan — halal, GMO, feed and food supply-chain research
 
-**ISO:** Wheat, ruminant, poultry and regional livestock export systems. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** KAZ · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Grazing varies with winter feed supplements; commercial poultry rations may include imported soy.
+Wheat, ruminant, poultry and regional livestock export systems.
 
 ## Farm → feed → slaughter → processing
 
-Sunflower and regional oil blends; verify imports.
+Grazing varies with winter feed supplements; commercial poultry rations may include imported soy.
 
 ### Evidence currently available
 
-Examine farm winter feed, export meat certificates, halal certifier recognition, cold chain and indigenous forage.
+No verified animal feed GE-origin share.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-[Kazakhstan competent food authorities](https://www.gov.kz/) and EAEU requirements require current crosswalk.
+Sunflower and regional oil blends; verify imports.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-No verified animal feed GE-origin share.
+[Kazakhstan competent food authorities](https://www.gov.kz/) and EAEU requirements require current crosswalk.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[FAOSTAT](https://www.fao.org/faostat/); [Comtrade](https://comtradeplus.un.org/)
+Examine farm winter feed, export meat certificates, halal certifier recognition, cold chain and indigenous forage.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[FAOSTAT](https://www.fao.org/faostat/); [Comtrade](https://comtradeplus.un.org/)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 

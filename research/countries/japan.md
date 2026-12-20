@@ -1,18 +1,18 @@
 # Japan — halal, GMO, feed and food supply-chain research
 
-**ISO:** Halal tourism, niche meat market and food imports. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** JPN · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Halal certification is not nationally uniform; imported frozen meat and domestic animal feed need distinct audit.
+Halal tourism, niche meat market and food imports.
 
 ## Farm → feed → slaughter → processing
 
-Soy, canola, rice bran and local vegetable oils differ by establishment; source data missing.
+Halal certification is not nationally uniform; imported frozen meat and domestic animal feed need distinct audit.
 
 ### Evidence currently available
 
-Japanese-language halal scanner/apps, foreign tourist restaurants, meat import origins and kitchen cross-contact.
+No halal-specific GM-origin feed prevalence estimate.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-[Japan Consumer Affairs Agency](https://www.caa.go.jp/en/) and food labeling rules; certifier-recognition varies.
+Soy, canola, rice bran and local vegetable oils differ by establishment; source data missing.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-No halal-specific GM-origin feed prevalence estimate.
+[Japan Consumer Affairs Agency](https://www.caa.go.jp/en/) and food labeling rules; certifier-recognition varies.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[FAOSTAT](https://www.fao.org/faostat/); [CAA](https://www.caa.go.jp/en/)
+Japanese-language halal scanner/apps, foreign tourist restaurants, meat import origins and kitchen cross-contact.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[FAOSTAT](https://www.fao.org/faostat/); [CAA](https://www.caa.go.jp/en/)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 

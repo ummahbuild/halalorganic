@@ -1,18 +1,18 @@
 # India — halal, GMO, feed and food supply-chain research
 
-**ISO:** Large buffalo-meat export sector and varied state food regulations. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** IND · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Buffalo feeding includes grazing, residues and concentrates depending on farm; cottonseed by-products and imported meal need sampling.
+Large buffalo-meat export sector and varied state food regulations.
 
 ## Farm → feed → slaughter → processing
 
-Cottonseed, soybean, mustard, palm and other oils vary regionally.
+Buffalo feeding includes grazing, residues and concentrates depending on farm; cottonseed by-products and imported meal need sampling.
 
 ### Evidence currently available
 
-Audit exporter abattoirs, approved plants, slaughter method, cold chain, animal welfare and certification destinations.
+No measured Indian buffalo meat GMP feed exposure identified. Crop biotech events vary; do not assume cotton GE implies GM buffalo meat.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-[APEDA](https://apeda.gov.in/) registers relevant export meat facilities; do not equate exporter with individually certified halal lot.
+Cottonseed, soybean, mustard, palm and other oils vary regionally.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-No measured Indian buffalo meat GMP feed exposure identified. Crop biotech events vary; do not assume cotton GE implies GM buffalo meat.
+[APEDA](https://apeda.gov.in/) registers relevant export meat facilities; do not equate exporter with individually certified halal lot.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[APEDA](https://apeda.gov.in/); [FSSAI](https://fssai.gov.in/)
+Audit exporter abattoirs, approved plants, slaughter method, cold chain, animal welfare and certification destinations.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[APEDA](https://apeda.gov.in/); [FSSAI](https://fssai.gov.in/)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 
