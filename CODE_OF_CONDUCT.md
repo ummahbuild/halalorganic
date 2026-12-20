@@ -1,0 +1,3 @@
+# Code of conduct
+
+Use evidence-centered and respectful discussion. Contributors may come from different Islamic schools of jurisprudence, scientific disciplines and faiths. Do not question participants' sincerity, stereotype nationalities or label vendors or individuals as knowingly noncompliant without verified evidence and due process. Avoid harassment, doxxing, threats, discrimination or publication of sensitive personal/supplier information. Report concerns privately to repository maintainers via GitHub's reporting mechanisms. Maintainers may remove inappropriate contributions and restrict participation, applying rules consistently.

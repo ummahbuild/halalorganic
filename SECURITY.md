@@ -1,0 +1,3 @@
+# Security and responsible disclosure
+
+**No production food-safety or halal-certification service is deployed by this repository's research scaffold.** Do not publish leaked supplier documents, individual medical information, credentials, unredacted audit findings or personally identifying complainant details. Open a private security advisory through GitHub when available. Data entering future systems must be access controlled, encrypted, logged, and subject to approval and retention rules. Safety-critical release decisions must be made by authorized human operators, not automated model guesses. Any CVE, food safety hazard or fraud allegation should be privately escalated to competent authorities and affected operators before public attribution.
