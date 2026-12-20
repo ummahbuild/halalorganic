@@ -1,0 +1,36 @@
+{
+  "id": "DEMO-PRODUCT-001",
+  "demo": true,
+  "product": {
+    "name": "Example chicken breast — demonstration only",
+    "gtin": null,
+    "country": null
+  },
+  "dimensions": {
+    "halal": {
+      "status": "unknown",
+      "evidence": []
+    },
+    "organic": {
+      "status": "unknown",
+      "evidence": []
+    },
+    "feed_gmo": {
+      "status": "unknown",
+      "evidence": []
+    },
+    "nutrition": {
+      "status": "unknown",
+      "evidence": []
+    },
+    "food_safety": {
+      "status": "unknown",
+      "evidence": []
+    }
+  },
+  "notes": [
+    "This is an illustrative design, not a verified product.",
+    "GM feed does not make conventional animals genetically engineered.",
+    "Unknown does not mean haram or unsafe."
+  ]
+}
