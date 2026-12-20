@@ -1,45 +1,61 @@
 # Global country research atlas 🌍
 
-This atlas covers **34 countries and territories/markets** selected for Muslim-majority consumption, halal export importance, agricultural biotechnology, or food safety and halal-app infrastructure. Country inclusion does not imply the entire market is Muslim, the whole meat supply is halal, or all meat contains GM-derived inputs. **Every page is a living research draft**, not a compliance audit.
+This atlas covers **50 countries and territories/markets** selected for Muslim-majority consumption, halal export importance, agricultural biotechnology, or food safety and halal-app infrastructure. Country inclusion does not imply the entire market is Muslim, the whole meat supply is halal, or all meat contains GM-derived inputs. **Every page is a living research draft**, not a compliance audit.
 
 ## Read by country
 
 | Country | ISO | Report |
 | --- | --- | --- |
 | Indonesia | IDN | [Country profile](indonesia.md) |
-| Malaysia | Halal-certification leader and domestic poultry/food-processing market. | [Country profile](malaysia.md) |
-| Saudi Arabia | GCC market with domestic poultry, frozen imports and growing food production. | [Country profile](saudi-arabia.md) |
-| United Arab Emirates | Import, food service and re-export hub with domestic farm investments. | [Country profile](united-arab-emirates.md) |
-| Qatar | Import-reliant meat market with domestic dairy and poultry initiatives. | [Country profile](qatar.md) |
-| Kuwait | High-import Gulf meat and restaurant market. | [Country profile](kuwait.md) |
-| Bahrain | GCC meat-import and food-service market. | [Country profile](bahrain.md) |
-| Oman | Gulf market with imports, fisheries, livestock and food-security investments. | [Country profile](oman.md) |
-| Türkiye | Large poultry, food-manufacturing and regional trade economy. | [Country profile](turkiye.md) |
-| Egypt | Major population market with domestic poultry, beef, soybean crushing and imported commodities. | [Country profile](egypt.md) |
-| Pakistan | Large mixed poultry and ruminant system with locally produced cotton and imports. | [Country profile](pakistan.md) |
-| Bangladesh | Large poultry and aquaculture sector, imported oils and feed ingredients. | [Country profile](bangladesh.md) |
-| Nigeria | Large Muslim consumer population, agricultural R&D, commercial poultry and mixed livestock sectors. | [Country profile](nigeria.md) |
-| Kenya | Regional livestock, maize and animal-feed market; formal and informal halal operations. | [Country profile](kenya.md) |
-| Morocco | Livestock, poultry and imported feed commodities with regional olive production. | [Country profile](morocco.md) |
-| Algeria | Commercial poultry and imported animal-feed commodity market. | [Country profile](algeria.md) |
-| Tunisia | Olive-producing market with imported feed and poultry supply. | [Country profile](tunisia.md) |
-| Sudan | Sorghum, sesame, pastoral livestock and disrupted trade environment. | [Country profile](sudan.md) |
-| Somalia | Pastoral livestock economy and imported processed food, exposed to drought and trade disruption. | [Country profile](somalia.md) |
-| Senegal | Millet/groundnut and livestock production with imported commodity feeds. | [Country profile](senegal.md) |
-| Kazakhstan | Wheat, ruminant, poultry and regional livestock export systems. | [Country profile](kazakhstan.md) |
-| Uzbekistan | Cottonseed by-products, grain, growing food industry and poultry. | [Country profile](uzbekistan.md) |
-| Brunei | Highly regulated halal market with imported ingredients and livestock products. | [Country profile](brunei.md) |
-| Thailand | Major poultry and processed food exporter with significant Muslim consumer and export markets. | [Country profile](thailand.md) |
-| China | Major soy crushing and processing economy with region-specific halal (qingzhen) supply systems. | [Country profile](china.md) |
-| Brazil | Leading global supplier of export halal chicken and large producer of GE soy/maize. | [Country profile](brazil.md) |
-| Argentina | Major soymeal and commodity export origin supplying halal-market poultry-feed factories. | [Country profile](argentina.md) |
-| United States | High GE acreage, large meat and feed industries, minority halal market. | [Country profile](united-states.md) |
-| Australia | Major halal red meat export origin with grain-fed and pasture-raised operations. | [Country profile](australia.md) |
-| New Zealand | Pasture livestock exporter with supplemental feeding in some systems. | [Country profile](new-zealand.md) |
-| India | Large buffalo-meat export sector and varied state food regulations. | [Country profile](india.md) |
-| Singapore | Imports most meats and has independent halal and food safety frameworks. | [Country profile](singapore.md) |
-| Japan | Halal tourism, niche meat market and food imports. | [Country profile](japan.md) |
-| Canada | GE canola/soy origin, meat export and diverse halal market. | [Country profile](canada.md) |
+| Malaysia | MYS | [Country profile](malaysia.md) |
+| Saudi Arabia | SAU | [Country profile](saudi-arabia.md) |
+| United Arab Emirates | ARE | [Country profile](united-arab-emirates.md) |
+| Qatar | QAT | [Country profile](qatar.md) |
+| Kuwait | KWT | [Country profile](kuwait.md) |
+| Bahrain | BHR | [Country profile](bahrain.md) |
+| Oman | OMN | [Country profile](oman.md) |
+| Türkiye | TUR | [Country profile](turkiye.md) |
+| Egypt | EGY | [Country profile](egypt.md) |
+| Pakistan | PAK | [Country profile](pakistan.md) |
+| Bangladesh | BGD | [Country profile](bangladesh.md) |
+| Nigeria | NGA | [Country profile](nigeria.md) |
+| Kenya | KEN | [Country profile](kenya.md) |
+| Morocco | MAR | [Country profile](morocco.md) |
+| Algeria | DZA | [Country profile](algeria.md) |
+| Tunisia | TUN | [Country profile](tunisia.md) |
+| Sudan | SDN | [Country profile](sudan.md) |
+| Somalia | SOM | [Country profile](somalia.md) |
+| Senegal | SEN | [Country profile](senegal.md) |
+| Kazakhstan | KAZ | [Country profile](kazakhstan.md) |
+| Uzbekistan | UZB | [Country profile](uzbekistan.md) |
+| Brunei | BRN | [Country profile](brunei.md) |
+| Thailand | THA | [Country profile](thailand.md) |
+| China | CHN | [Country profile](china.md) |
+| Brazil | BRA | [Country profile](brazil.md) |
+| Argentina | ARG | [Country profile](argentina.md) |
+| United States | USA | [Country profile](united-states.md) |
+| Australia | AUS | [Country profile](australia.md) |
+| New Zealand | NZL | [Country profile](new-zealand.md) |
+| India | IND | [Country profile](india.md) |
+| Singapore | SGP | [Country profile](singapore.md) |
+| Japan | JPN | [Country profile](japan.md) |
+| Canada | CAN | [Country profile](canada.md) |
+| United Kingdom | GBR | [Country profile](united-kingdom.md) |
+| Germany | DEU | [Country profile](germany.md) |
+| France | FRA | [Country profile](france.md) |
+| Netherlands | NLD | [Country profile](netherlands.md) |
+| South Africa | ZAF | [Country profile](south-africa.md) |
+| Ethiopia | ETH | [Country profile](ethiopia.md) |
+| Tanzania | TZA | [Country profile](tanzania.md) |
+| Uganda | UGA | [Country profile](uganda.md) |
+| Jordan | JOR | [Country profile](jordan.md) |
+| Iraq | IRQ | [Country profile](iraq.md) |
+| Iran | IRN | [Country profile](iran.md) |
+| Lebanon | LBN | [Country profile](lebanon.md) |
+| Maldives | MDV | [Country profile](maldives.md) |
+| Philippines | PHL | [Country profile](philippines.md) |
+| Vietnam | VNM | [Country profile](vietnam.md) |
+| South Korea | KOR | [Country profile](south-korea.md) |
 
 ## Cross-country priorities
 

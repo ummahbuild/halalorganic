@@ -55,3 +55,7 @@ Current scripts and services may evolve; use [roadmap](docs/roadmap.md) for whic
 - [ ] Documentation and tests updated as applicable
 
 Contributors agree to the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Contributor rights and review
+
+By submitting a contribution, you confirm you have the right to submit it under the applicable repository license: MIT for original software, CC BY 4.0 for original research and data. Third-party rights remain intact. Disclose funding and conflicts. See [contributor tracks](docs/contributor-tracks.md) and [field protocol](docs/field-research-protocol.md). Use a feature branch and PR; do not commit confidential evidence. Reviewers should check source meaning, not merely URL presence.

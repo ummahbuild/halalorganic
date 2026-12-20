@@ -4,6 +4,12 @@
 
 Halal Organic is a public, interdisciplinary project investigating the global halal food supply chain, including genetically engineered crops (GMOs), commercial animal feeds, religious compliance, animal welfare, contamination, food processing, restaurant oils, cold chains, nutrition, food safety and the opportunities for independently verified organic halal products.
 
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Validation](https://github.com/ummahbuild/halalorganic/actions/workflows/validate.yml/badge.svg)](https://github.com/ummahbuild/halalorganic/actions/workflows/validate.yml)
+
+## Start here
+
+**50 country profiles** (34 initial profiles plus 16 new scoping agendas). [Browse the atlas](research/countries/README.md) · [Find an issue](https://github.com/ummahbuild/halalorganic/issues) · [Contribute](CONTRIBUTING.md).
+
 ## Why this exists
 
 A halal certificate answers religious-compliance questions within its **actual scope**. It does **not**, by itself, prove the product is organic, non-GMO, low-sodium, pasture-raised or nutritionally optimal. Modern meat production may involve maize and soybean meal feed, veterinary medicines, processing aids, packaging, global logistics and restaurant cooking oils. Each needs separate evidence.
@@ -41,7 +47,7 @@ The Qur'an connects the lawful and good: [Al-Baqarah 2:168](https://quran.com/2/
 
 Prioritize **Indonesia, Malaysia, Saudi Arabia, UAE, Türkiye, Egypt, Pakistan, Bangladesh, Nigeria, Kenya, Thailand, Brazil, Argentina, United States, China, India, Australia and New Zealand**. Every profile must distinguish verified legal standards, current official evidence, trade observations, commercial hypotheses and unknowns. Country religions and national market assumptions are **not** evidence that an individual product is halal or GM-related.
 
-## Proposed monorepo
+## Monorepo structure
 
 ```text
 apps/            research website · consumer scanner · supplier portal
@@ -54,7 +60,7 @@ scripts/         validation / import / reproducibility checks
 .github/         issue templates and validation workflows
 ```
 
-**Implementation status:** This repository begins as an evidence-backed research and architecture scaffold; production apps and database integrations are **planned, not deployed**. See [roadmap](docs/roadmap.md).
+**Implementation status:** The Next.js research explorer and read-only API are implemented; production certification, mobile scanning and database integrations are **planned, not deployed**. See [roadmap](docs/roadmap.md).
 
 ## Proposed product: Halal & Tayyib Passport
 
@@ -81,6 +87,23 @@ For a meat or restaurant product, display **independent, verifiable fields**: ac
 
 **Independent and accessible.** Researchers, farmers, scholars, veterinarians, dietitians and engineers are welcome. Respect supplier confidentiality, food safety and privacy. No doxxing, unsupported allegations or fake certificates.
 
-**Licensing:** original code is intended for MIT and original documentation/data for CC BY 4.0, subject to final rights review and third-party attribution. No third-party source material is relicensed by inclusion. See [LICENSE](LICENSE) and [DATA-LICENSE.md](DATA-LICENSE.md).
+**Licensing:** original software is MIT-licensed; original research prose and data are CC BY 4.0 where contributors have the necessary rights. No third-party source material is relicensed by inclusion. See [LICENSE](LICENSE) and [DATA-LICENSE.md](DATA-LICENSE.md).
 
 **This repository does not issue halal certifications or medical advice.**
+## Quick start
+
+```sh
+git clone https://github.com/ummahbuild/halalorganic.git
+cd halalorganic
+corepack enable
+pnpm install
+pnpm check
+pnpm test
+pnpm dev
+```
+
+Web: http://localhost:3000 · API: http://localhost:4000/v1/countries
+
+## Help wanted
+
+See [contributor tracks](docs/contributor-tracks.md), [field protocols](docs/field-research-protocol.md) and [open issues](https://github.com/ummahbuild/halalorganic/issues).

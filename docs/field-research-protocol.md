@@ -1,0 +1,3 @@
+# Field research protocol
+
+Define country, city, facility type, sample frame and recruitment before collection. Obtain permission and ethics review where required. Use coded IDs, redact invoices, protect staff and supplier identities. Collect feed formula by cohort, ingredient origin, halal/organic certificate scope, slaughter and processing dates, packaging declaration, cold-chain records, cooking oil invoice and kitchen practices. Laboratory tests require accredited methods, chain of custody, detection limits and jurisdiction-specific limits. Record refusals and missingness. Publish aggregate results, uncertainty, conflicts and correction history; never infer national prevalence from convenience samples.

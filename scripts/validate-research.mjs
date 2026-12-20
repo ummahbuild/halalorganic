@@ -16,7 +16,7 @@ async function walk(path=""){
 }
 await walk();
 const registry=JSON.parse(await read("data/country-registry.json")),codes=new Set();
-for(const c of registry.countries){if(codes.has(c.iso))errors.push("Duplicate "+c.iso);codes.add(c.iso);try{const file=await read(c.path);if(!file.includes("Evidence currently available"))errors.push("Missing evidence: "+c.path);}catch{errors.push("Missing file: "+c.path);}}
+for(const c of registry.countries){if(!/^[A-Z]{3}$/.test(c.iso))errors.push("Invalid ISO "+c.iso);if(codes.has(c.iso))errors.push("Duplicate "+c.iso);codes.add(c.iso);try{const file=await read(c.path);if(!file.includes("**ISO:** "+c.iso)||/\nundefined\s*(\n|$)/.test(file))errors.push("Invalid profile metadata: "+c.path);if(!file.includes("Evidence currently available"))errors.push("Missing evidence: "+c.path);}catch{errors.push("Missing file: "+c.path);}}
 const lines=(await read("data/research-imports.csv")).trim().split(/\r?\n/),header=lines.shift().split(",");
 for(let i=0;i<lines.length;i++){
  const cells=lines[i].split(",");
