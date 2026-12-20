@@ -1,0 +1,28 @@
+name: Country research
+description: Improve a national halal, animal-feed, GMO or organic supply-chain profile.
+title: "[country] "
+body:
+  - type: input
+    id: country
+    attributes:
+      label: Country and ISO code
+    validations:
+      required: true
+  - type: textarea
+    id: findings
+    attributes:
+      label: Proposed findings and chain stage
+    validations:
+      required: true
+  - type: textarea
+    id: citations
+    attributes:
+      label: Primary public sources, dates, denominator, methods
+    validations:
+      required: true
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Uncertainties, opposing evidence and field verification
+    validations:
+      required: true

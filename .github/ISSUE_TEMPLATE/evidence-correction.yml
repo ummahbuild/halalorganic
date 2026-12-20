@@ -1,0 +1,22 @@
+name: Correct a research claim
+description: Flag a disputed, stale, unverified or inconsistent claim.
+title: "[correction] "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Exact repository file or line
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Original claim and why it is disputed
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed replacement with primary source
+    validations:
+      required: true
