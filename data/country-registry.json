@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.1",
+  "updated": "2026-12-20",
+  "note": "Profiles are preliminary, not national prevalence datasets.",
+  "countries": [
+    {
+      "iso": "IDN",
+      "name": "Indonesia",
+      "path": "research/countries/indonesia.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Halal-certification leader and domestic poultry/food-processing market.",
+      "name": "Malaysia",
+      "path": "research/countries/malaysia.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "GCC market with domestic poultry, frozen imports and growing food production.",
+      "name": "Saudi Arabia",
+      "path": "research/countries/saudi-arabia.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Import, food service and re-export hub with domestic farm investments.",
+      "name": "United Arab Emirates",
+      "path": "research/countries/united-arab-emirates.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Import-reliant meat market with domestic dairy and poultry initiatives.",
+      "name": "Qatar",
+      "path": "research/countries/qatar.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "High-import Gulf meat and restaurant market.",
+      "name": "Kuwait",
+      "path": "research/countries/kuwait.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "GCC meat-import and food-service market.",
+      "name": "Bahrain",
+      "path": "research/countries/bahrain.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Gulf market with imports, fisheries, livestock and food-security investments.",
+      "name": "Oman",
+      "path": "research/countries/oman.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Large poultry, food-manufacturing and regional trade economy.",
+      "name": "Türkiye",
+      "path": "research/countries/turkiye.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Major population market with domestic poultry, beef, soybean crushing and imported commodities.",
+      "name": "Egypt",
+      "path": "research/countries/egypt.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Large mixed poultry and ruminant system with locally produced cotton and imports.",
+      "name": "Pakistan",
+      "path": "research/countries/pakistan.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Large poultry and aquaculture sector, imported oils and feed ingredients.",
+      "name": "Bangladesh",
+      "path": "research/countries/bangladesh.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Large Muslim consumer population, agricultural R&D, commercial poultry and mixed livestock sectors.",
+      "name": "Nigeria",
+      "path": "research/countries/nigeria.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Regional livestock, maize and animal-feed market; formal and informal halal operations.",
+      "name": "Kenya",
+      "path": "research/countries/kenya.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Livestock, poultry and imported feed commodities with regional olive production.",
+      "name": "Morocco",
+      "path": "research/countries/morocco.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Commercial poultry and imported animal-feed commodity market.",
+      "name": "Algeria",
+      "path": "research/countries/algeria.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Olive-producing market with imported feed and poultry supply.",
+      "name": "Tunisia",
+      "path": "research/countries/tunisia.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Sorghum, sesame, pastoral livestock and disrupted trade environment.",
+      "name": "Sudan",
+      "path": "research/countries/sudan.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Pastoral livestock economy and imported processed food, exposed to drought and trade disruption.",
+      "name": "Somalia",
+      "path": "research/countries/somalia.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Millet/groundnut and livestock production with imported commodity feeds.",
+      "name": "Senegal",
+      "path": "research/countries/senegal.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Wheat, ruminant, poultry and regional livestock export systems.",
+      "name": "Kazakhstan",
+      "path": "research/countries/kazakhstan.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Cottonseed by-products, grain, growing food industry and poultry.",
+      "name": "Uzbekistan",
+      "path": "research/countries/uzbekistan.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Highly regulated halal market with imported ingredients and livestock products.",
+      "name": "Brunei",
+      "path": "research/countries/brunei.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Major poultry and processed food exporter with significant Muslim consumer and export markets.",
+      "name": "Thailand",
+      "path": "research/countries/thailand.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Major soy crushing and processing economy with region-specific halal (qingzhen) supply systems.",
+      "name": "China",
+      "path": "research/countries/china.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Leading global supplier of export halal chicken and large producer of GE soy/maize.",
+      "name": "Brazil",
+      "path": "research/countries/brazil.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Major soymeal and commodity export origin supplying halal-market poultry-feed factories.",
+      "name": "Argentina",
+      "path": "research/countries/argentina.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "High GE acreage, large meat and feed industries, minority halal market.",
+      "name": "United States",
+      "path": "research/countries/united-states.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Major halal red meat export origin with grain-fed and pasture-raised operations.",
+      "name": "Australia",
+      "path": "research/countries/australia.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Pasture livestock exporter with supplemental feeding in some systems.",
+      "name": "New Zealand",
+      "path": "research/countries/new-zealand.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Large buffalo-meat export sector and varied state food regulations.",
+      "name": "India",
+      "path": "research/countries/india.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Imports most meats and has independent halal and food safety frameworks.",
+      "name": "Singapore",
+      "path": "research/countries/singapore.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "Halal tourism, niche meat market and food imports.",
+      "name": "Japan",
+      "path": "research/countries/japan.md",
+      "review_status": "scoping"
+    },
+    {
+      "iso": "GE canola/soy origin, meat export and diverse halal market.",
+      "name": "Canada",
+      "path": "research/countries/canada.md",
+      "review_status": "scoping"
+    }
+  ]
+}

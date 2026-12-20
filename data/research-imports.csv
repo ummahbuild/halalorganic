@@ -1,0 +1,10 @@
+reporter,reporter_iso,year,hs_code,flow,partner,quantity_kg,quantity_tonnes,measurement,gmo_status,source_url
+Indonesia,IDN,2025,230400,imports,World,5963430000,5963430,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/IDN/year/2025/tradeflow/Imports/partner/ALL/product/230400
+Indonesia,IDN,2025,230400,imports,Brazil,3866300000,3866300,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/IDN/year/2025/tradeflow/Imports/partner/ALL/product/230400
+Indonesia,IDN,2025,230400,imports,Argentina,1848610000,1848610,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/IDN/year/2025/tradeflow/Imports/partner/ALL/product/230400
+Saudi Arabia,SAU,2025,230400,imports,World,1910280000,1910280,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/SAU/year/2025/tradeflow/Imports/partner/ALL/product/230400
+Saudi Arabia,SAU,2025,230400,imports,Argentina,1700400000,1700400,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/SAU/year/2025/tradeflow/Imports/partner/ALL/product/230400
+Malaysia,MYS,2024,230400,imports,World,1386650000,1386650,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/MYS/year/2024/tradeflow/Imports/partner/ALL/product/230400
+Malaysia,MYS,2024,230400,imports,Argentina,1306930000,1306930,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/MYS/year/2024/tradeflow/Imports/partner/ALL/product/230400
+Türkiye,TUR,2024,230400,imports,World,1450640000,1450640,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/TUR/year/2024/tradeflow/Imports/partner/ALL/product/230400
+Türkiye,TUR,2024,230400,imports,Argentina,1094540000,1094540,importer_reported,unknown,https://wits.worldbank.org/trade/comtrade/en/country/TUR/year/2024/tradeflow/Imports/partner/ALL/product/230400
