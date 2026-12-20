@@ -1,18 +1,18 @@
 # Bahrain — halal, GMO, feed and food supply-chain research
 
-**ISO:** GCC meat-import and food-service market. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** BHR · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Map imported frozen chicken, feed-linked domestic production and distribution separately.
+GCC meat-import and food-service market.
 
 ## Farm → feed → slaughter → processing
 
-Restaurant oils and regional commodity suppliers require on-site evidence.
+Map imported frozen chicken, feed-linked domestic production and distribution separately.
 
 ### Evidence currently available
 
-Trace importers, kitchens, catering suppliers and food-contact material declarations.
+No direct GM feed provenance dataset identified.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-[Ministry of Health](https://www.moh.gov.bh/) and relevant food/control authorities require updated verification.
+Restaurant oils and regional commodity suppliers require on-site evidence.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-No direct GM feed provenance dataset identified.
+[Ministry of Health](https://www.moh.gov.bh/) and relevant food/control authorities require updated verification.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[FAOSTAT](https://www.fao.org/faostat/); [WHO](https://www.who.int/)
+Trace importers, kitchens, catering suppliers and food-contact material declarations.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[FAOSTAT](https://www.fao.org/faostat/); [WHO](https://www.who.int/)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 

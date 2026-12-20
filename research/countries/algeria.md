@@ -1,18 +1,18 @@
 # Algeria — halal, GMO, feed and food supply-chain research
 
-**ISO:** Commercial poultry and imported animal-feed commodity market. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** DZA · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Imported soy/maize origins and domestic feed factories require event-level records.
+Commercial poultry and imported animal-feed commodity market.
 
 ## Farm → feed → slaughter → processing
 
-Olive, sunflower and blended oils; supplier origins unverified.
+Imported soy/maize origins and domestic feed factories require event-level records.
 
 ### Evidence currently available
 
-Study feed tenders, import approvals, domestic poultry, cold storage and organic cost.
+No measured national halal GMO exposure figure.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-[Algerian Ministry of Commerce](https://www.commerce.gov.dz/) for food regulation; relevant halal scheme to verify.
+Olive, sunflower and blended oils; supplier origins unverified.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-No measured national halal GMO exposure figure.
+[Algerian Ministry of Commerce](https://www.commerce.gov.dz/) for food regulation; relevant halal scheme to verify.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[UN Comtrade](https://comtradeplus.un.org/); [FAOSTAT](https://www.fao.org/faostat/)
+Study feed tenders, import approvals, domestic poultry, cold storage and organic cost.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[UN Comtrade](https://comtradeplus.un.org/); [FAOSTAT](https://www.fao.org/faostat/)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 

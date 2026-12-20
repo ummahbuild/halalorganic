@@ -1,18 +1,18 @@
 # Bangladesh — halal, GMO, feed and food supply-chain research
 
-**ISO:** Large poultry and aquaculture sector, imported oils and feed ingredients. · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
+**ISO:** BGD · **Research status:** preliminary scoping report (not an audited national assessment) · **Updated:** 2026-12-20.
 
 ## Role in the global system
 
-Investigate commercial poultry rations and aquafeed, Bt eggplant as distinct direct-food GMO pathway.
+Large poultry and aquaculture sector, imported oils and feed ingredients.
 
 ## Farm → feed → slaughter → processing
 
-Soybean, palm and traditional mustard oil; actual restaurant market share and import-origin sourcing missing.
+Investigate commercial poultry rations and aquafeed, Bt eggplant as distinct direct-food GMO pathway.
 
 ### Evidence currently available
 
-Audit fishmeal, fish oil and soymeal feed; fish farming, poultry cold chains, restaurant frying and home food storage.
+No representative halal feed provenance dataset; commercial GM crop use should be specified by crop/event.
 
 ### Important distinction
 
@@ -20,25 +20,25 @@ These observations do **not** establish a measured percentage of halal meat rais
 
 ## Cooking oils, restaurants and households
 
-[Bangladesh Food Safety Authority](https://bfsa.gov.bd/) and halal certifier frameworks; check current mandatory/voluntary scope.
+Soybean, palm and traditional mustard oil; actual restaurant market share and import-origin sourcing missing.
 
 The downstream audit should follow import/crushing source → bulk oil supplier → restaurant invoice → oil-blend ingredients → fryer handling and reuse → finished meal. Include cold storage, shared prep surfaces, packaging and safe handling at home. Never describe unmeasured oil use as a national percentage.
 
 ## Halal, food safety and biosafety governance
 
-No representative halal feed provenance dataset; commercial GM crop use should be specified by crop/event.
+[Bangladesh Food Safety Authority](https://bfsa.gov.bd/) and halal certifier frameworks; check current mandatory/voluntary scope.
 
 Record certifier name, recognition by importing market, exact facility/product scope, current certificate expiry, animal-feed controls, hygiene management, halal labeling and the applicability of organic claims. A regulator allowing trade does not validate all products.
 
 ## Country-specific next research tasks
 
-[Comtrade](https://comtradeplus.un.org/); [WHO](https://www.who.int/)
+Audit fishmeal, fish oil and soymeal feed; fish farming, poultry cold chains, restaurant frying and home food storage.
 
 **Minimum data request:** feed mill formula by animal life stage; shipment/ingredient bills; slaughterhouse official approval and halal certificate; restaurant cooking oil procurement; testing for applicable contaminants; accredited organic supplier records; consumer app/certifier directory links; producer and regulator response.
 
 ## Public sources
 
-undefined
+[Comtrade](https://comtradeplus.un.org/); [WHO](https://www.who.int/)
 
 General methods: [research methodology](../../docs/research-methodology.md), [GMO/feed/oils](../gmo-feed-oils.md), [trade codes](../trade-commodity-codes.md), [health evidence](../health-and-safety.md).
 
